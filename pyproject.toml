@@ -50,7 +50,7 @@ build-backend = "poetry.core.masonry.api"
 
 
 [tool.poetry.dependencies]
-python-gitlab = "^9.0"
+python-gitlab = "^9.1"
 termcolor = "^3.4"
 
 [tool.poetry.group.dev.dependencies]
